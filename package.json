@@ -1,0 +1,11 @@
+{
+  "name": "saas-org-starter",
+  "private": true,
+  "workspaces": ["api", "web"],
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev -w api\" \"npm run dev -w web\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
